@@ -88,7 +88,7 @@ RUN npm run build
 # - PYTHONDONTWRITEBYTECODE: .pyc 파일을 만들지 않는다.
 # - PYTHONUNBUFFERED: 로그를 버퍼링 없이 즉시 출력한다 (docker logs 용).
 ###################################################
-FROM python:3.14-slim AS backend-base
+FROM python:3.15-slim AS backend-base
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
